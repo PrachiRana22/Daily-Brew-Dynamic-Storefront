@@ -1,0 +1,31 @@
+{
+  "sections": {
+    "benefits": {
+      "kicker": "Craft and extraction",
+      "heading": "Why Daily Brew tastes cleaner"
+    },
+    "ingredients": {
+      "kicker": "Full transparency",
+      "heading": "Ingredients and sourcing"
+    },
+    "howToServe": {
+      "kicker": "Three steps",
+      "heading": "How to serve"
+    },
+    "reviews": {
+      "kicker": "Verified buyers",
+      "heading": "Customer reviews"
+    },
+    "faqs": {
+      "kicker": "Common questions",
+      "heading": "Frequently asked questions"
+    }
+  },
+  "footerNote": "Small-batch Chikmagalur Arabica cold brew, bottled chilled in Bengaluru.",
+  "copyright": "© 2026 Daily Brew. A made-up brand created for a take-home assignment.",
+  "emptyCart": {
+    "title": "Your cart is empty.",
+    "text": "Add a 6-pack of cold brew to get started."
+  },
+  "checkoutConfirmation": "Order {order} confirmed. It ships in 1–2 business days."
+}

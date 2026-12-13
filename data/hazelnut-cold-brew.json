@@ -1,0 +1,170 @@
+{
+  "id": "hazelnut",
+  "slug": "hazelnut-cold-brew",
+  "shortName": "Hazelnut Cold Brew",
+  "category": "Flavoured Cold Brew",
+  "name": "Daily Brew Hazelnut Cold Brew, 200 ml × 6 pack",
+  "subtitle": "Roasted Arabica Infused with Natural Hazelnut · Unsweetened",
+  "packDetails": "200 ml × 6 glass bottles · 1,200 ml total",
+  "price": 580,
+  "mrp": 650,
+  "currency": "₹",
+  "inStock": true,
+  "availabilityText": "In stock · Ships in 1–2 business days · Delivery in 3–7 business days",
+  "caffeine": "About 150 mg per 200 ml bottle",
+  "shelfLife": "60 days unopened, refrigerated at 2–6 °C. Finish within 7 days of opening.",
+  "tastingNotes": [
+    "Roasted Hazelnut",
+    "Caramelised Cocoa",
+    "Velvety Finish"
+  ],
+  "images": [
+    {
+      "src": "./assets/images/hazelnut-pack.webp",
+      "alt": "Daily Brew Hazelnut Cold Brew 200 ml 6-pack amber glass bottles with roasted hazelnuts on a stone slab",
+      "caption": "6-pack"
+    },
+    {
+      "src": "./assets/images/hazelnut-pour.webp",
+      "alt": "Daily Brew Hazelnut Cold Brew over ice with a swirl of milk and whole roasted hazelnuts",
+      "caption": "With milk"
+    }
+  ],
+  "description": "Our signature Chikmagalur Arabica cold-steeped for 18 hours and delicately infused with natural roasted hazelnut botanical extract. All the warm, nutty aroma of a café hazelnut iced coffee—without a single gram of sugary syrup.",
+  "benefits": [
+    {
+      "title": "Natural Roasted Hazelnut Infusion",
+      "detail": "Crafted with real toasted hazelnut botanical extract blended during cold steeping—warm nutty depth with zero artificial syrup aftertaste."
+    },
+    {
+      "title": "18-Hour Velvet Extraction",
+      "detail": "An extended cold steep builds a rounder, medium-roast body that pairs seamlessly with toasted hazelnut aromatics."
+    },
+    {
+      "title": "Unsweetened Cafe Indulgence",
+      "detail": "Zero added sugar and just 10 kcal per bottle, giving you total control whether you sip it crisp and black or creamy with milk."
+    }
+  ],
+  "ingredients": {
+    "list": "100% Arabica roasted coffee beans, RO purified water, natural roasted hazelnut flavour extract.",
+    "origin": "Single-origin Karnataka Arabica paired with natural botanical hazelnut extract.",
+    "dietary": "Unsweetened · Dairy-free · 100% Vegan · Contains tree nut extract",
+    "nutrition": [
+      {
+        "label": "Energy",
+        "value": "10 kcal"
+      },
+      {
+        "label": "Added Sugar",
+        "value": "0 g"
+      },
+      {
+        "label": "Caffeine",
+        "value": "About 150 mg"
+      },
+      {
+        "label": "Total Carbs",
+        "value": "1.6 g"
+      }
+    ],
+    "nutritionTitle": "Per 200 ml bottle"
+  },
+  "howToServe": [
+    {
+      "step": "01",
+      "title": "Chill & swirl well",
+      "detail": "Keep the bottle refrigerated at 2–6 °C and give it a gentle swirl so the hazelnut aroma spreads evenly."
+    },
+    {
+      "step": "02",
+      "title": "Pour over clear ice",
+      "detail": "Release the aroma by pouring 200 ml slowly over 4–5 large ice cubes in a wide tumbler."
+    },
+    {
+      "step": "03",
+      "title": "Splash with milk if desired",
+      "detail": "Delicious straight black, or add 60 ml chilled oat or toned milk for an effortless iced hazelnut latte."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does Hazelnut Cold Brew taste sweet or syrupy?",
+      "answer": "Not at all. There is zero added sugar or artificial sweetener—the hazelnut character comes purely from roasted hazelnut aroma and natural extract, leaving a dry, refined finish."
+    },
+    {
+      "question": "Is this safe for people with nut allergies?",
+      "answer": "Because we infuse this blend with natural roasted hazelnut extract, it is not recommended for individuals with tree-nut allergies. Try our Classic Cold Brew for a pure 100% coffee option."
+    },
+    {
+      "question": "Which milk pairs best with Hazelnut Cold Brew?",
+      "answer": "Barista oat milk and chilled almond milk accentuate the toasted nut notes beautifully, while regular toned dairy milk creates a classic silky café hazelnut iced coffee."
+    },
+    {
+      "question": "How is it different from the Classic Cold Brew?",
+      "answer": "Hazelnut Cold Brew uses a slightly longer 18-hour steep for a rounder, softer body and adds natural roasted hazelnut extract, whereas Classic delivers pure dark-cacao single-estate Arabica clarity."
+    }
+  ],
+  "reviews": {
+    "average": 4.9,
+    "count": 168,
+    "items": [
+      {
+        "author": "Ananya Deshmukh",
+        "location": "Pune",
+        "date": "06 Dec 2026",
+        "rating": 5,
+        "title": "Finally a flavoured cold brew with no sugar!",
+        "body": "Most hazelnut coffees taste like liquid candy. Daily Brew nailed the balance—you smell toasted hazelnuts the moment you open the cap, yet the palate stays crisp and authentic."
+      },
+      {
+        "author": "Devansh Kapoor",
+        "location": "New Delhi",
+        "date": "22 Nov 2026",
+        "rating": 5,
+        "title": "Best iced hazelnut latte in 10 seconds",
+        "body": "Pour this over ice with a splash of oat milk and it beats ₹320 café drinks every single time. The glass bottles also keep the flavour super fresh."
+      },
+      {
+        "author": "Meera Krishnan",
+        "location": "Chennai",
+        "date": "01 Dec 2026",
+        "rating": 5,
+        "title": "Smooth afternoon ritual",
+        "body": "Love how subtle and nutty it is without feeling heavy. Arrived well packed and cold. My sister and I finished the 6-pack in four days!"
+      },
+      {
+        "author": "Siddharth Joshi",
+        "location": "Bengaluru",
+        "date": "09 Dec 2026",
+        "rating": 5,
+        "title": "Aroma fills the room as soon as you pour",
+        "body": "You can tell it uses natural roasted hazelnut extract instead of cheap syrup. Works surprisingly well straight over clear ice when I want zero calories."
+      },
+      {
+        "author": "Tanvi Malhotra",
+        "location": "Mumbai",
+        "date": "16 Nov 2026",
+        "rating": 4,
+        "title": "Velvety finish with almond milk",
+        "body": "Really smooth 18-hour steep with no harsh bitterness. A tiny splash of unsweetened almond milk brings out the caramelised cocoa notes beautifully."
+      },
+      {
+        "author": "Arjun Sengupta",
+        "location": "Kolkata",
+        "date": "28 Nov 2026",
+        "rating": 5,
+        "title": "Office fridge favourite",
+        "body": "Ordered a 6-pack for my studio desk and two colleagues immediately asked for the link. Tastes indulgent without being sugary."
+      },
+      {
+        "author": "Priya Menon",
+        "location": "Kochi",
+        "date": "03 Dec 2026",
+        "rating": 5,
+        "title": "Perfect balance of roast and hazelnut",
+        "body": "The Arabica coffee stays front and centre while the roasted hazelnut lingers nicely on the finish. Zero syrupy sweetness makes it super drinkable every day."
+      }
+    ]
+  },
+  "priceNote": "Inclusive of all taxes · Free delivery on orders above ₹500"
+}

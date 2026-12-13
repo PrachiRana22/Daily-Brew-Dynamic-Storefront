@@ -1,0 +1,14 @@
+{
+  "name": "daily-brew-storefront",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Daily Brew product page template + scheduled offer banner (plain HTML/CSS/JS, content from JSON)",
+  "scripts": {
+    "start": "npx --yes serve . -l 3000",
+    "test": "node tests/qa.mjs"
+  },
+  "devDependencies": {
+    "puppeteer": "^26.1.0",
+    "puppeteer-core": "^26.1.0"
+  }
+}

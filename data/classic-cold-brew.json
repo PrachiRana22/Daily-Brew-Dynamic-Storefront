@@ -1,0 +1,170 @@
+{
+  "id": "classic",
+  "slug": "classic-cold-brew",
+  "shortName": "Classic Cold Brew",
+  "category": "Ready-to-Drink Cold Brew",
+  "name": "Daily Brew Classic Cold Brew, 200 ml × 6 pack",
+  "subtitle": "100% Single-Estate Chikmagalur Arabica · Unsweetened",
+  "packDetails": "200 ml × 6 glass bottles · 1,200 ml total",
+  "price": 540,
+  "mrp": 600,
+  "currency": "₹",
+  "inStock": true,
+  "availabilityText": "In stock · Ships in 1–2 business days · Delivery in 3–7 business days",
+  "caffeine": "About 150 mg per 200 ml bottle",
+  "shelfLife": "60 days unopened, refrigerated at 2–6 °C. Finish within 7 days of opening.",
+  "tastingNotes": [
+    "Dark Cacao",
+    "Toasted Almond",
+    "Clean Finish"
+  ],
+  "images": [
+    {
+      "src": "./assets/images/classic-pour.webp",
+      "alt": "Daily Brew Classic Cold Brew poured over crystal-clear ice cubes in a glass tumbler",
+      "caption": "Over ice"
+    },
+    {
+      "src": "./assets/images/classic-pack.webp",
+      "alt": "Daily Brew Classic Cold Brew 200 ml 6-pack amber glass bottles chilled on a travertine stone surface",
+      "caption": "6-pack"
+    }
+  ],
+  "description": "Steeped cold for 16 unhurried hours using medium-dark roasted Chikmagalur Arabica beans and RO purified water. Expect a rich, naturally sweet cacao body with crisp clarity and none of the harsh bite of hot-brewed iced coffee.",
+  "benefits": [
+    {
+      "title": "16-Hour Slow Steeped",
+      "detail": "Cold-extracted in small batches for 16 hours to draw out velvety chocolate aromatics while leaving bitter tannins behind."
+    },
+    {
+      "title": "Zero Added Sugar",
+      "detail": "Just 8 kcal per bottle, made with no added sugar, no preservatives and no artificial concentrates."
+    },
+    {
+      "title": "Smooth, Balanced Taste",
+      "detail": "A slow cold steep gives a rounded, well-balanced cup with less of the sharp bite you get from hot-brewed iced coffee."
+    }
+  ],
+  "ingredients": {
+    "list": "100% Arabica roasted coffee beans, RO purified water.",
+    "origin": "Shade-grown single-estate Arabica from Chikmagalur, Karnataka (1,350 m elevation).",
+    "dietary": "Unsweetened · Dairy-free · Gluten-free · 100% Vegan",
+    "nutrition": [
+      {
+        "label": "Energy",
+        "value": "8 kcal"
+      },
+      {
+        "label": "Added Sugar",
+        "value": "0 g"
+      },
+      {
+        "label": "Caffeine",
+        "value": "About 150 mg"
+      },
+      {
+        "label": "Total Carbs",
+        "value": "1.4 g"
+      }
+    ],
+    "nutritionTitle": "Per 200 ml bottle"
+  },
+  "howToServe": [
+    {
+      "step": "01",
+      "title": "Shake gently",
+      "detail": "Give your chilled 200 ml bottle a quick swirl to blend the naturally occurring Arabica coffee oils."
+    },
+    {
+      "step": "02",
+      "title": "Pour over ice",
+      "detail": "Fill a tall glass with 4–5 clear ice cubes and pour straight from the bottle—no brewing or dilution required."
+    },
+    {
+      "step": "03",
+      "title": "Add milk or water to taste",
+      "detail": "Enjoy black as a crisp morning pick-me-up, or top with 50 ml chilled milk, oat milk, or a splash of tonic water."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How long does Daily Brew Classic Cold Brew stay fresh?",
+      "answer": "Sealed packs keep for 60 days in the fridge at 2–6 °C. Once opened, finish the bottle within 7 days and keep it refrigerated."
+    },
+    {
+      "question": "How much caffeine is in each 200 ml bottle?",
+      "answer": "Each 200 ml bottle has about 150 mg of caffeine. Daily Brew products are food, not medicine, so if you are pregnant, have a heart condition or take medication, please check with your doctor first."
+    },
+    {
+      "question": "Does it contain any sugar, milk, or preservatives?",
+      "answer": "None at all. Classic Cold Brew contains strictly two ingredients: 100% Arabica roasted coffee beans and RO purified water. We rely on cold-chain bottling rather than chemical preservatives."
+    },
+    {
+      "question": "Is this a concentrate or ready to drink?",
+      "answer": "It is brewed at ready-to-drink strength so you can twist, pour over ice, and sip immediately. If you prefer a lighter iced americano or iced latte, simply add a splash of water or milk."
+    }
+  ],
+  "reviews": {
+    "average": 4.8,
+    "count": 214,
+    "items": [
+      {
+        "author": "Aarav Mehta",
+        "location": "Bengaluru",
+        "date": "18 Nov 2026",
+        "rating": 5,
+        "title": "Replaced my morning cafe run",
+        "body": "Zero bitterness and genuinely smooth even without milk. I keep a 6-pack stocked in my fridge every week—saves me time before 9 AM standups and tastes cleaner than most specialty cafes."
+      },
+      {
+        "author": "Rhea Nair",
+        "location": "Mumbai",
+        "date": "04 Dec 2026",
+        "rating": 5,
+        "title": "Soft, rich and a dark chocolate finish",
+        "body": "I was hesitant because hot black coffee is usually too harsh for me. This cold brew is noticeably softer with a dark chocolate finish, and one bottle keeps me going all afternoon."
+      },
+      {
+        "author": "Kabir Verma",
+        "location": "Gurugram",
+        "date": "29 Nov 2026",
+        "rating": 4,
+        "title": "Great over ice with oat milk",
+        "body": "Packaging arrived well-chilled with zero leaks. I love pouring it over large ice cubes with a dash of oat milk. Would love a 12-pack subscription option next."
+      },
+      {
+        "author": "Sneha Iyer",
+        "location": "Hyderabad",
+        "date": "08 Dec 2026",
+        "rating": 5,
+        "title": "Clean unsweetened dark cacao notes",
+        "body": "Most bottled coffees sneak in sugar or taste watered down. Daily Brew actually tastes like a fresh cafe cold brew poured straight from a tap—crisp, bold, and zero weird aftertaste."
+      },
+      {
+        "author": "Rohan Kulkarni",
+        "location": "Pune",
+        "date": "12 Nov 2026",
+        "rating": 5,
+        "title": "My pre-run staple",
+        "body": "One chilled 200 ml bottle 20 minutes before my morning run is my routine now. The amber glass bottles also keep the aroma locked in much better than cans."
+      },
+      {
+        "author": "Neha Sharma",
+        "location": "New Delhi",
+        "date": "25 Nov 2026",
+        "rating": 5,
+        "title": "Consistently fresh batch every order",
+        "body": "On my fourth pack now and every single bottle has had the exact same balanced roast profile. Brilliant over tonic water with an orange peel on warm afternoons."
+      },
+      {
+        "author": "Vikramaditya Rao",
+        "location": "Chennai",
+        "date": "02 Dec 2026",
+        "rating": 4,
+        "title": "Bold roast without the burnt edge",
+        "body": "As someone who usually brews South Indian filter decoction, I appreciated how full-bodied this is even chilled black. It arrived properly cold and well packed."
+      }
+    ]
+  },
+  "priceNote": "Inclusive of all taxes · Free delivery on orders above ₹500"
+}

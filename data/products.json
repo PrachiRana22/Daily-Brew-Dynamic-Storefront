@@ -1,0 +1,17 @@
+{
+  "default": "classic",
+  "products": [
+    {
+      "id": "classic",
+      "slug": "classic-cold-brew",
+      "label": "Classic Cold Brew",
+      "file": "classic-cold-brew.json"
+    },
+    {
+      "id": "hazelnut",
+      "slug": "hazelnut-cold-brew",
+      "label": "Hazelnut Cold Brew",
+      "file": "hazelnut-cold-brew.json"
+    }
+  ]
+}
