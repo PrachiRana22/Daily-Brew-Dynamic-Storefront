@@ -9,6 +9,12 @@
 **Note:** Daily Brew is a fictional coffee brand created for a development assignment. This is a frontend demonstration, not a production e-commerce platform.
 
 
+## Live Demo :- https://prachirana22.github.io/Daily-Brew-Dynamic-Storefront/
+
+## Project Demo Video :- https://drive.google.com/drive/folders/17GZlvmw9jfp-wfYxFZ5wcodDPX2PQETh?usp=sharing
+
+## GitHub Repository :- https://github.com/PrachiRana22/Daily-Brew-Dynamic-Storefront
+
 "Daily Brew" is a made-up coffee brand used for a Tech Intern take-home assignment. This repo is **Part A only**
 (product page template + scheduled offer banner). Part B lives in its own repository.
 
