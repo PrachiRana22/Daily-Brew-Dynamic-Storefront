@@ -8,7 +8,6 @@
 
 **Note:** Daily Brew is a fictional coffee brand created for a development assignment. This is a frontend demonstration, not a production e-commerce platform.
 
-🎥 **Video walkthrough (5 min):** _paste the Loom / YouTube (Unlisted) / Drive link here_
 
 "Daily Brew" is a made-up coffee brand used for a Tech Intern take-home assignment. This repo is **Part A only**
 (product page template + scheduled offer banner). Part B lives in its own repository.
