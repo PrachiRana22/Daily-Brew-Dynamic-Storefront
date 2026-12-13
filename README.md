@@ -64,7 +64,7 @@ are invalid, the banner stays hidden and the product page still works. The banne
 
 ## What I tested
 
-Headless Chromium 158 driven by `puppeteer-core`. Run it yourself: `npm install && npm test` (about 40 seconds; the
+Headless Chrome driven by `puppeteer`. Run it yourself: `npm install && npm test` (about 40 seconds; the
 live-expiry check waits for the 30-second timer).
 
 | Check | Result |
